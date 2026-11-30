@@ -1,5 +1,35 @@
 [
   {
+    "date": "2026-11-30",
+    "items_added": 1,
+    "items_evaluated": 11,
+    "queries": 40,
+    "primary_documents_read": 0,
+    "primary_sources_checked": [
+      "DSCA major arms sales",
+      "DoD contract announcements",
+      "EDGE news",
+      "WAM",
+      "UK MoD / gov.uk",
+      "SEC EDGAR (AAR)",
+      "Tawazun Council",
+      "The Defense Post (follow-up fetch)",
+      "Honeywell Aerospace newsroom (follow-up fetch)"
+    ],
+    "blocked_domains": [
+      "www.dsca.mil",
+      "www.war.gov",
+      "www.wam.ae",
+      "www.edgegroup.ae",
+      "www.gov.uk",
+      "www.sec.gov",
+      "www.tawazun.ae",
+      "thedefensepost.com",
+      "www.honeywellaerospace.com"
+    ],
+    "note": "40 searches and fetches (31 searches, 9 fetches) covering all 8 service lines (2 each), 4 scopes and all watchlist names (AAR, Serco, Babcock, Amentum, KBR, CAE, Hanwha, EDGE, Embraer, Generation 5, AMMROC, Calidus, General Atomics, Lockheed, Boeing, GE, Airbus, Leonardo, Tawazun, GAL). Nine hosts failed with ENOTFOUND, so 0 primary documents were read (below the minimum of 3 because of network limits). One watch item added (Oman F-16 sustainment, single source). Decision notes already state overdue status, so none were edited."
+  },
+  {
     "date": "2026-11-27",
     "items_added": 1,
     "items_evaluated": 10,

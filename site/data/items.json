@@ -1001,6 +1001,26 @@
     "basis": "No Gulf customer; context only for the refueling line."
   },
   {
+    "id": "20260907-us-approves-188m-f-16-sustainment-sale-to-oman",
+    "date": "2026-09-07",
+    "headline": "US reportedly approves possible $188M sale of F-16 sustainment services and equipment to Oman",
+    "priority": "watch",
+    "scope": "UAE / GCC",
+    "signal_type": "Policy / government",
+    "lines": [
+      "Military MRO"
+    ],
+    "companies": [],
+    "confidence": "Likely",
+    "evidence": "Single source",
+    "source": "Search snippet from The Defense Post (URL dated 7 Sep 2026). The DSCA notice was not opened (host blocked). Contractor, scope detail and whether the sale is signed were not verified.",
+    "url": "https://thedefensepost.com/2026/09/07/us-f16-sustainment-oman/",
+    "why": "Another Gulf F-16 operator is buying sustainment under US FMS, which suggests US-prime-led support in Oman and little open demand for a UAE-based provider. It matters to Military MRO only as a regional demand signal.",
+    "action": "No action now.",
+    "basis": "Single-source FMS approval in a non-UAE market with no named GAL role; context only.",
+    "added": "2026-11-30"
+  },
+  {
     "id": "20260907-bahrain-airshow-2028",
     "date": "2026-09-07",
     "headline": "Bahrain International Airshow (planned 18-20 Nov 2026) postponed to 15-17 Nov 2028",
