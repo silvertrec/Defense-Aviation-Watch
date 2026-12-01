@@ -22,8 +22,8 @@
       "why": "The 15 September term sheet covers L-SAM, M-SAM and Chunmoo with phased localisation. A joint venture is only to be pursued, subject to government approvals, and the reports do not mention sustainment or training. Support demand is probable but not yet defined, and the timing depends on a definitive agreement."
     }
   ],
-  "refreshed": "2026-11-30T09:00:00+04:00",
-  "summary": "No new UAE or GCC sustainment, MRO, manpower, training, UAS, tanker, SAR or firefighting development naming GAL or a watchlist company was verified for 23 to 30 November. About 40 searches and fetches across all service lines, scopes and watchlist names returned material already on file or older, including AAR's pending MRO Holdings deal and the Hanwha-EDGE term sheet (still no definitive agreement). One watch item was added: a single-source report of a possible $188M US F-16 sustainment sale to Oman. Every primary-source fetch failed because the hosts are outside the session's allowed network, so no primary document was read and all findings rest on search snippets.",
+  "refreshed": "2026-12-01T07:00:04+04:00",
+  "summary": "No new UAE or GCC sustainment, MRO, manpower, training, UAS, tanker, SAR or firefighting development naming GAL or a watchlist company was found for 24 November to 1 December. 31 searches and fetches across all service lines, scopes and watchlist names returned only material already on file or older, including AAR's pending MRO Holdings deal (closing expected around February, per AAR's 10-Q as reported) and the Hanwha-EDGE term sheet (no definitive agreement). No items were added. All seven primary-source fetches failed because the hosts are outside the session's allowed network, so no primary document was read and all findings rest on search snippets.",
   "watch": [
     "Embraer response on the GAL MoU versus the Generation 5 Holding role; any AMMROC announcement",
     "Definitive EDGE-Hanwha agreement and whether a JV is formed; sustainment and training scope",
@@ -36,8 +36,8 @@
   ],
   "headline": "Nothing new changes GAL's position this week. Three decisions remain overdue; the one action is for Commercial Strategy to settle the Embraer C-390 position.",
   "changes": [
-    "One watch item added: possible US F-16 sustainment sale to Oman (single source, September date).",
+    "No change: no items added this run.",
     "Decisions for Embraer C-390 (due 13 Nov), UAS and EDGE-Hanwha (due 20 Nov) remain overdue and need owner updates.",
-    "Primary-source access still blocked; DoD notices, DSCA, WAM, EDGE and SEC unverified for an eighth run."
+    "Primary-source access still blocked; DoD notices, DSCA, WAM, EDGE and SEC unverified for a ninth run."
   ]
 }
