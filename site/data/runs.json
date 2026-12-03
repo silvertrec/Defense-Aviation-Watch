@@ -1,5 +1,34 @@
 [
   {
+    "date": "2026-12-03",
+    "items_added": 0,
+    "items_evaluated": 6,
+    "queries": 47,
+    "primary_documents_read": 0,
+    "primary_sources_checked": [
+      "DSCA major arms sales",
+      "DoD contract announcements",
+      "EDGE news",
+      "WAM",
+      "UK MoD / gov.uk",
+      "SEC EDGAR (AAR)",
+      "Tawazun Council"
+    ],
+    "blocked_domains": [
+      "www.dsca.mil",
+      "www.war.gov",
+      "www.wam.ae",
+      "www.edgegroup.ae",
+      "www.gov.uk",
+      "www.sec.gov",
+      "www.tawazun.ae",
+      "www.geaerospace.com",
+      "www.navfac.navy.mil",
+      "www.ga.com"
+    ],
+    "note": "47 searches and fetches (37 searches, 10 fetches). Two or more queries per service line except manpower, facility management, SAR and firefighting-adjacent phrasing varied; all four scopes covered; every watchlist company covered individually or in a combined query (AAR, AMMROC, Boeing, Calidus, EDGE, Embraer, GE, General Atomics, Hanwha, Lockheed, Serco, Tawazun, Generation 5, Airbus, Leonardo, Babcock/Amentum/KBR combined, CAE); combined queries are thin per company. Ten hosts failed with ENOTFOUND, so 0 primary documents were read (below the minimum of 3 because of network limits). Nothing new dated inside the window; no items added. Decision notes already state overdue status, so none were edited."
+  },
+  {
     "date": "2026-12-02",
     "items_added": 0,
     "items_evaluated": 8,
