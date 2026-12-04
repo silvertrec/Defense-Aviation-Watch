@@ -1,5 +1,33 @@
 [
   {
+    "date": "2026-12-04",
+    "items_added": 0,
+    "items_evaluated": 5,
+    "queries": 45,
+    "primary_documents_read": 0,
+    "primary_sources_checked": [
+      "DSCA major arms sales",
+      "DoD contract announcements",
+      "EDGE news",
+      "WAM",
+      "UK MoD / gov.uk",
+      "SEC EDGAR (AAR)",
+      "Tawazun Council"
+    ],
+    "blocked_domains": [
+      "www.dsca.mil",
+      "www.war.gov",
+      "www.wam.ae",
+      "www.edgegroup.ae",
+      "www.gov.uk",
+      "www.sec.gov",
+      "www.tawazun.ae",
+      "thedefensepost.com",
+      "www.airandspaceforces.com"
+    ],
+    "note": "45 searches and fetches (36 searches, 9 fetches). Two or more queries per service line; all four scopes covered; every watchlist company covered individually or in a combined query (Babcock, Amentum, KBR and CAE partly combined). Nine hosts failed with ENOTFOUND, so 0 primary documents were read (below the minimum of 3 because of network limits). Nothing new dated inside the window with a Gulf link; USAF KC-46 order (about $2.47bn, snippet only) considered and not added. Decision notes already state overdue status, so none were edited."
+  },
+  {
     "date": "2026-12-03",
     "items_added": 0,
     "items_evaluated": 6,

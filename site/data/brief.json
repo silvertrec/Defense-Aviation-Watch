@@ -22,8 +22,8 @@
       "why": "The 15 September term sheet covers L-SAM, M-SAM and Chunmoo with phased localisation. A joint venture is only to be pursued, subject to government approvals, and the reports do not mention sustainment or training. Support demand is probable but not yet defined, and the timing depends on a definitive agreement."
     }
   ],
-  "refreshed": "2026-12-03T07:00:00+04:00",
-  "summary": "No new UAE or GCC sustainment, MRO, manpower, training, UAS, tanker, SAR or firefighting development naming GAL or a watchlist company was found for 26 November to 3 December. 37 searches and 10 fetches across all service lines, scopes and watchlist names returned only material already on file or older. AAR's MRO Holdings deal is still pending (closing expected in AAR fiscal Q3 2027; outlets differ on value). The Hanwha-EDGE term sheet has no definitive agreement. No items were added. All ten fetches failed because the hosts are outside the session's allowed network, so no primary document was read and all findings rest on search snippets.",
+  "refreshed": "2026-12-04T07:00:00+04:00",
+  "summary": "No new UAE or GCC sustainment, MRO, manpower, training, UAS, tanker, SAR or firefighting development naming GAL or a watchlist company was found for 27 November to 4 December. 45 searches and fetches across all service lines, scopes and watchlist names returned only material already on file or older. The only fresh item, a USAF order for 15 more KC-46As (about $2.47bn, late November, snippet only), has no Gulf link, so it was not added. AAR's MRO Holdings deal is still pending and the Hanwha-EDGE term sheet has no definitive agreement. All fetches failed because the hosts are outside the session's allowed network, so no primary document was read and every finding rests on search snippets.",
   "watch": [
     "Embraer response on the GAL MoU versus the Generation 5 Holding role; any AMMROC announcement",
     "Definitive EDGE-Hanwha agreement and whether a JV is formed; sustainment and training scope",
@@ -38,6 +38,6 @@
   "changes": [
     "No change: no items added this run.",
     "Decisions for Embraer C-390 (due 13 Nov), UAS and EDGE-Hanwha (due 20 Nov) remain overdue and need owner updates.",
-    "Primary-source access still blocked; DoD notices, DSCA, WAM, EDGE and SEC unverified for an eleventh run."
+    "Primary-source access still blocked; DoD notices, DSCA, WAM, EDGE and SEC unverified for a twelfth run."
   ]
 }
