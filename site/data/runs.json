@@ -1,5 +1,31 @@
 [
   {
+    "date": "2026-12-08",
+    "items_added": 0,
+    "items_evaluated": 4,
+    "queries": 35,
+    "primary_documents_read": 0,
+    "primary_sources_checked": [
+      "DSCA major arms sales",
+      "DoD contract announcements",
+      "EDGE news",
+      "WAM",
+      "UK MoD / gov.uk",
+      "SEC EDGAR (AAR)",
+      "Tawazun Council"
+    ],
+    "blocked_domains": [
+      "www.dsca.mil",
+      "www.war.gov",
+      "www.wam.ae",
+      "www.edgegroup.ae",
+      "www.gov.uk",
+      "www.sec.gov",
+      "www.tawazun.ae"
+    ],
+    "note": "35 searches and fetches (28 searches, 7 fetches). At least two queries per service line, all four scopes covered, every watchlist company covered individually or in combined queries (Calidus, GE, Lockheed, Boeing, General Atomics, Serco, Babcock, Amentum, KBR, Airbus, Leonardo, CAE combined). Seven primary hosts failed with ENOTFOUND, so 0 primary documents were read (below the minimum of 3 because of network limits). Considered and not added: US Coast Guard MH-60R order (no Gulf link), undated Kuwait V2X/Kay/Vertex sustainment awards, KBR Al Dhafra task orders (May 2026, stale), Saudi King Saud Air Base tender (no scope detail). Decision notes already state overdue status, so none were edited."
+  },
+  {
     "date": "2026-12-07",
     "items_added": 0,
     "items_evaluated": 5,
