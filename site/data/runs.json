@@ -1,5 +1,35 @@
 [
   {
+    "date": "2026-12-09",
+    "items_added": 0,
+    "items_evaluated": 6,
+    "queries": 42,
+    "primary_documents_read": 0,
+    "primary_sources_checked": [
+      "DSCA major arms sales",
+      "DoD contract announcements",
+      "EDGE news",
+      "WAM",
+      "UK MoD / gov.uk",
+      "SEC EDGAR (AAR)",
+      "Tawazun Council",
+      "Federal Register",
+      "Defense Daily"
+    ],
+    "blocked_domains": [
+      "www.dsca.mil",
+      "www.war.gov",
+      "www.wam.ae",
+      "www.edgegroup.ae",
+      "www.gov.uk",
+      "www.sec.gov",
+      "www.tawazun.ae",
+      "www.federalregister.gov",
+      "www.defensedaily.com"
+    ],
+    "note": "42 searches and fetches (32 searches, 10 fetches). At least two queries per service line, all four scopes covered, every watchlist company covered individually or in combined queries. Nine hosts failed with ENOTFOUND, so 0 primary documents were read (below the minimum of 3 because of network limits). Considered and not added: Kuwait KC-130J/C-17 and Oman F-16 DSCA notices (snippets only, dates unverified), Falcon Aviation UAE SAR contract (undated), KC-46 Lot 13 (no Gulf link), USCG MH-60 order (no Gulf link), Isa Air Base BOS option year ends 30 Nov 2026 (already on file). Decision notes already state overdue status, so none were edited."
+  },
+  {
     "date": "2026-12-08",
     "items_added": 0,
     "items_evaluated": 4,
