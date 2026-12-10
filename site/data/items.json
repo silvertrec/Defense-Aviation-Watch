@@ -1063,6 +1063,30 @@
     "added": "2026-11-27"
   },
   {
+    "id": "20260723-ammroc-and-airbus-defence-and-space-sign-sustain",
+    "date": "2026-07-23",
+    "headline": "AMMROC and Airbus Defence and Space sign MoU to explore military aircraft sustainment cooperation in the UAE and region, focused on C295 and A330 MRTT (Farnborough, 23 July 2026)",
+    "priority": "watch",
+    "scope": "UAE / GCC",
+    "signal_type": "Partnership / MoU",
+    "lines": [
+      "Military MRO",
+      "Aerial refueling"
+    ],
+    "companies": [
+      "AMMROC",
+      "Airbus"
+    ],
+    "confidence": "Likely",
+    "evidence": "Single source",
+    "source": "Zawya press-release page and search snippets citing a WAM article, seen via search on 10 Dec 2026. The primary release was not opened (hosts blocked). It is an MoU to explore cooperation, not a contract; no value, scope split or timeline verified. GAL is not mentioned in what we saw.",
+    "url": "https://www.zawya.com/en/press-release/companies-news/ammroc-and-airbus-defence-and-space-sign-mou-to-enhance-military-aircraft-sustainment-capabilities-across-the-region-407424",
+    "why": "Military MRO and Aerial refueling: AMMROC, the UAE military MRO peer, is lining up OEM sustainment partnerships on the A330 MRTT, a platform the UAE operates. This could narrow the third-party support scope open to GAL and shows AMMROC building OEM ties alongside its Embraer position.",
+    "action": "No action now.",
+    "basis": "Early signal from a single source, an MoU only, with no decision window under 180 days.",
+    "added": "2026-12-10"
+  },
+  {
     "id": "20251117-embraer-c-390-uae-orders-10-options-for-10-more-emb",
     "date": "2025-11-17",
     "headline": "Embraer C-390: UAE orders 10 (options for 10 more); Embraer names Generation 5 Holding exclusive UAE MRO and training partner, alongside its Nov 2025 MoUs with AMMROC and GAL",

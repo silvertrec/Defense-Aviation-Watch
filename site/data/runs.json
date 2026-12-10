@@ -1,5 +1,39 @@
 [
   {
+    "date": "2026-12-10",
+    "items_added": 1,
+    "items_evaluated": 9,
+    "queries": 46,
+    "primary_documents_read": 0,
+    "primary_sources_checked": [
+      "DSCA major arms sales",
+      "DoD contract announcements",
+      "EDGE news",
+      "WAM",
+      "UK MoD / gov.uk",
+      "SEC EDGAR (AAR)",
+      "Tawazun Council",
+      "GE Aerospace press",
+      "General Atomics press",
+      "Leonardo press",
+      "The Defense Post"
+    ],
+    "blocked_domains": [
+      "www.dsca.mil",
+      "www.war.gov",
+      "www.wam.ae",
+      "www.edgegroup.ae",
+      "www.gov.uk",
+      "www.sec.gov",
+      "www.tawazun.ae",
+      "www.geaerospace.com",
+      "www.ga.com",
+      "www.leonardo.com",
+      "thedefensepost.com"
+    ],
+    "note": "46 searches and fetches (35 searches, 11 fetches). At least two queries per service line, all four scopes and every watchlist company covered individually or in combined queries. Eleven hosts failed with ENOTFOUND, so 0 primary documents were read (below the minimum of 3 because of network limits). Added: AMMROC-Airbus MoU (23 Jul 2026, single source, watch). Considered and not added: Belgium MQ-9B logistics modification (no Gulf link), KC-46 Lot 13 (no Gulf link), Thrush Saudi firefighting aircraft (Apr 2026, no UAE link), GE-MEPC Saudi F110 agreements (Feb 2026, outside window), Falcon Aviation UAE SAR contract (undated), Kuwait KC-130J trainer support (Mar 2026, outside window), Boeing global F-15 support contract (no Gulf named). Decision notes already state overdue status, so none were edited."
+  },
+  {
     "date": "2026-12-09",
     "items_added": 0,
     "items_evaluated": 6,
