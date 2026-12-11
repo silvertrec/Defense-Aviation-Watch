@@ -1,5 +1,31 @@
 [
   {
+    "date": "2026-12-11",
+    "items_added": 0,
+    "items_evaluated": 6,
+    "queries": 41,
+    "primary_documents_read": 0,
+    "primary_sources_checked": [
+      "DSCA major arms sales",
+      "DoD contract announcements",
+      "WAM",
+      "EDGE news",
+      "SEC EDGAR (AAR)",
+      "UK MoD / gov.uk",
+      "Tawazun Council"
+    ],
+    "blocked_domains": [
+      "www.dsca.mil",
+      "www.defense.gov",
+      "www.wam.ae",
+      "www.edgegroup.ae",
+      "www.sec.gov",
+      "www.gov.uk",
+      "www.tawazun.ae"
+    ],
+    "note": "41 searches and fetches (34 searches, 7 fetches). Eight service lines, four scopes and all watchlist companies covered individually or in combined queries; some watchlist names (Hanwha, Generation 5, Airbus, Leonardo, Babcock, Amentum, KBR, CAE, Serco, GE, Lockheed, Boeing, Calidus, Embraer, AMMROC, AAR) had a query, EDGE and Tawazun via a combined query, General Atomics via the Calidus query. Seven primary hosts failed with ENOTFOUND, so 0 primary documents were read (below the minimum of 3 because of network limits). Nothing new added. Considered and not added: KBR Al Dhafra AFCAP task orders (May 2026, outside window), US KC-46 Lot 13 (no Gulf link), Leonardo Kuwait Eurofighter support (Sept 2025, old), CAE US/Morocco awards (no UAE link). Tawazun, Generation 5, Airbus, Leonardo, Babcock, Amentum, KBR, CAE produced no new signal."
+  },
+  {
     "date": "2026-12-10",
     "items_added": 1,
     "items_evaluated": 9,
