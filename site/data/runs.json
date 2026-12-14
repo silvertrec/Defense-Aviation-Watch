@@ -1,5 +1,31 @@
 [
   {
+    "date": "2026-12-14",
+    "items_added": 0,
+    "items_evaluated": 5,
+    "queries": 34,
+    "primary_documents_read": 0,
+    "primary_sources_checked": [
+      "DSCA major arms sales",
+      "DoD contract announcements",
+      "WAM",
+      "EDGE news",
+      "SEC EDGAR (AAR)",
+      "UK MoD / gov.uk",
+      "Tawazun Council"
+    ],
+    "blocked_domains": [
+      "www.dsca.mil",
+      "www.war.gov",
+      "www.wam.ae",
+      "www.edgegroup.ae",
+      "www.sec.gov",
+      "www.gov.uk",
+      "www.tawazun.ae"
+    ],
+    "note": "34 searches and fetches (27 searches, 7 fetches). Service lines covered with one to two queries each (some combined), four scopes, and all watchlist companies individually or in combined queries (Serco, AAR, Embraer/Generation 5/AMMROC, Hanwha, Calidus/General Atomics, Boeing, Lockheed, GE, Airbus, Leonardo, CAE, Babcock, Amentum, KBR, Tawazun, EDGE). Seven primary hosts failed with ENOTFOUND, so 0 primary documents were read (below the minimum of 3 because of network limits); the per-line minimum of 2 queries was met only through combined queries. Nothing new added. Considered and not added: Boeing Middle East F-15 support USD 10.45bn (Janes snippet, year unclear, unverified), Insitu Abu Dhabi UAS centre (undated), Serco-Baker Tilly UAE MoU (undated), US Coast Guard MH-60R (no Gulf link). Tawazun, Airbus, Leonardo, Babcock, Amentum, KBR, CAE, Generation 5 produced no new signal."
+  },
+  {
     "date": "2026-12-11",
     "items_added": 0,
     "items_evaluated": 6,
