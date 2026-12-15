@@ -1,5 +1,33 @@
 [
   {
+    "date": "2026-12-15",
+    "items_added": 0,
+    "items_evaluated": 8,
+    "queries": 41,
+    "primary_documents_read": 0,
+    "primary_sources_checked": [
+      "DSCA major arms sales",
+      "DoD contract announcements",
+      "WAM",
+      "EDGE news",
+      "SEC EDGAR (AAR)",
+      "UK MoD / gov.uk",
+      "Tawazun Council"
+    ],
+    "blocked_domains": [
+      "www.dsca.mil",
+      "www.war.gov",
+      "www.wam.ae",
+      "www.edgegroup.ae",
+      "www.sec.gov",
+      "www.gov.uk",
+      "www.tawazun.ae",
+      "www.zawya.com",
+      "thedefensepost.com"
+    ],
+    "note": "41 searches and fetches (31 searches, 10 fetches). All eight service lines had at least two queries (some combined), all four scopes and all watchlist companies were covered individually or in combined queries. Seven primary hosts and two secondary hosts failed with ENOTFOUND, so 0 primary documents were read (below the minimum of 3 because of network limits). Nothing new added. Considered and not added: Kuwait MARSS counter-drone GBP 370m (reported October, no GAL line), KC-46 FMS ceiling USD 19.1bn (undated), Falcon Aviation UAE SAR contract (undated), Boeing global F-15 support IDIQ up to USD 131.23bn (Aug 2026, single source, no Gulf-specific scope), GE-MEPC F110 deals (Feb 2026, Saudi, outside window), EDGE purchase of Lockheed AMMROC stake (2020). Tawazun, Airbus, Leonardo, Babcock, Amentum, KBR, CAE, Serco and Generation 5 produced no new signal."
+  },
+  {
     "date": "2026-12-14",
     "items_added": 0,
     "items_evaluated": 5,
