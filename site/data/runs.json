@@ -1,5 +1,31 @@
 [
   {
+    "date": "2026-12-16",
+    "items_added": 0,
+    "items_evaluated": 6,
+    "queries": 31,
+    "primary_documents_read": 0,
+    "primary_sources_checked": [
+      "DSCA major arms sales",
+      "DoD contract announcements",
+      "WAM",
+      "EDGE news",
+      "SEC EDGAR (AAR)",
+      "UK MoD / gov.uk",
+      "Tawazun Council"
+    ],
+    "blocked_domains": [
+      "www.dsca.mil",
+      "www.war.gov",
+      "www.wam.ae",
+      "www.edgegroup.ae",
+      "www.sec.gov",
+      "www.gov.uk",
+      "www.tawazun.ae"
+    ],
+    "note": "31 searches and fetches (24 searches, 7 fetches). All eight service lines had two queries or a combined query, all four scopes and all watchlist companies were covered individually or in combined queries. Seven primary hosts failed with ENOTFOUND, so 0 primary documents were read (below the minimum of 3 because of network limits). Nothing new added. Considered and not added: GA Belgium MQ-9B logistics support USD 22.6m (2 Dec, not Gulf), Serco purchase of QinetiQ US USD 292m (Nov, no GAL line), USAF KC-46 order of 15 for USD 2.82bn (Nov, US production), Sikorsky USCG MH-60R (not Gulf), V2X C-12 IDIQ (not Gulf), Saudi King Saud Air Base tender (construction). Tawazun, Airbus, Leonardo, Babcock, Amentum, KBR, CAE, Serco, Generation 5 produced no new signal."
+  },
+  {
     "date": "2026-12-15",
     "items_added": 0,
     "items_evaluated": 8,
