@@ -1,5 +1,29 @@
 [
   {
+    "date": "2026-12-18",
+    "items_added": 0,
+    "items_evaluated": 8,
+    "queries": 34,
+    "primary_documents_read": 0,
+    "primary_sources_checked": [
+      "DSCA major arms sales",
+      "DoD contract announcements",
+      "WAM",
+      "EDGE news",
+      "SEC filings",
+      "UK gov MoD news"
+    ],
+    "blocked_domains": [
+      "www.dsca.mil",
+      "www.war.gov",
+      "www.wam.ae",
+      "www.edgegroup.ae",
+      "www.sec.gov",
+      "www.gov.uk"
+    ],
+    "note": "34 searches and fetches (28 searches, 6 fetches). All eight service lines, four scopes and watchlist names covered individually or in combined queries; Calidus, Generation 5, Tawazun, Hanwha, EDGE, AAR, Embraer, Lockheed, Boeing, GE, Airbus, Leonardo, CAE, Serco, Babcock, Amentum and KBR all appeared in queries. Six primary hosts failed with ENOTFOUND, so 0 primary documents were read (below the minimum of 3 because of network limits). Nothing new added. Considered and not added: Qatar AIM-9X notification 4 Dec (missiles, no GAL line), TAT Technologies TurbineAero APU MRO purchase 14 Dec (commercial), USCG MH-60R order (US), Qatar KC-46A, Oman F-16 sustainment and AAR/MRO Holdings (already on file), Saudi GAMI localization (background)."
+  },
+  {
     "date": "2026-12-17",
     "items_added": 0,
     "items_evaluated": 7,
