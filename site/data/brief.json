@@ -22,23 +22,23 @@
       "why": "The 15 September term sheet covers L-SAM, M-SAM and Chunmoo with phased localisation. A joint venture is only to be pursued, subject to government approvals, and the reports do not mention sustainment or training. Support demand is probable but not yet defined, and the timing depends on a definitive agreement."
     }
   ],
-  "refreshed": "2026-12-18T07:15:00+04:00",
-  "summary": "No new UAE or GCC sustainment, MRO, manpower, training, UAS, tanker, SAR or firefighting development naming GAL was found for 11 to 18 December. 34 searches and fetches across all service lines, scopes and watchlist names returned only material already on file or older. Nothing was added. AAR's MRO Holdings deal is still pending; search snippets of its 10-Q and 8-K put closing in AAR's fiscal Q3 ending February 2027. The Hanwha-EDGE term sheet has no definitive agreement. All six primary hosts tried failed to resolve, so no primary document was read and every finding rests on search snippets.",
+  "refreshed": "2026-12-21T07:30:00+04:00",
+  "summary": "No new UAE or GCC sustainment, MRO, manpower, training, UAS, tanker, SAR or firefighting development naming GAL was found for 14 to 21 December. Two watch items were added: Sanad's 25-year GE GEnx repair agreement (14 Dec, mostly commercial) and a reported Saudi acceptance of up to 48 F-35A (14 Dec). AAR's MRO Holdings deal is still pending, with closing expected by February 2027 per a 10-Q snippet, and the Hanwha-EDGE deal remains a term sheet. All six primary hosts failed to resolve, so every finding rests on search snippets.",
   "watch": [
     "Embraer response on the GAL MoU versus the Generation 5 Holding role; any AMMROC announcement",
     "AAR closing of the MRO Holdings 65% stake: expected Q3 FY2027 (roughly Dec to Feb) per a 10-Q snippet; watch for 8-K and any Gulf MRO capacity effect",
+    "Saudi F-35A programme: any sustainment, training or industrial participation scope that opens Gulf teaming routes (single source)",
     "Definitive EDGE-Hanwha agreement and whether a JV is formed; sustainment and training scope",
     "Whether EDGE repeats its bundled long-term support model in UAE UAS sustainment awards",
     "Kuwait F/A-18 training support (Boeing, FMS, 29 Oct): confirm against the DoD contract notice; whether similar in-country training scopes are offered to other Gulf users",
     "MRO Middle East and AIME (2-3 Feb 2027) and the UAE events calendar: confirm dates and plan partner meetings",
-    "IDEX and NAVDEX 2027: item on file says 21-25 Jan, but a search result listing gives 25-29 Jan (single source each, conflict unresolved); Dubai Airshow 2027 listed 15-19 Nov 2027. Confirm with organisers",
-    "Bahrain International Airshow reported postponed to Nov 2028 (single source): confirm with organiser and check where Gulf meetings move"
+    "IDEX and NAVDEX 2027: item on file says 21-25 Jan, but a search result listing gives 25-29 Jan (single source each, conflict unresolved); Dubai Airshow 2027 listed 15-19 Nov 2027. Confirm with organisers"
   ],
-  "headline": "Nothing new changes GAL's position this week. Three decisions remain overdue; the one action is for Commercial Strategy to settle the Embraer C-390 position.",
+  "headline": "Nothing changes GAL's position this week. The one action: Commercial Strategy to settle the Embraer C-390 position, overdue since 13 November.",
   "changes": [
-    "No change: no new items added.",
-    "Decisions for Embraer C-390 (due 13 Nov), UAS and EDGE-Hanwha (due 20 Nov) remain overdue and need owner updates.",
-    "AAR/MRO Holdings closing still pending; expected in fiscal Q3 ending February 2027 per 10-Q and 8-K snippets (unverified).",
-    "Primary-source access still blocked; DoD notices, DSCA, WAM, EDGE, SEC and UK gov unverified for a twenty-second run."
+    "Two watch items added: Sanad-GE GEnx repair deal; Saudi F-35A acceptance (both single-source snippets).",
+    "Decisions for Embraer C-390, UAS and EDGE-Hanwha remain overdue and need owner updates.",
+    "AAR/MRO Holdings closing still pending; no closing report found.",
+    "Primary-source access still blocked; DoD notices, DSCA, WAM, EDGE, SEC and UK gov unverified for a twenty-third run."
   ]
 }

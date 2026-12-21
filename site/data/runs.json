@@ -1,5 +1,30 @@
 [
   {
+    "date": "2026-12-21",
+    "items_added": 2,
+    "items_evaluated": 10,
+    "queries": 36,
+    "primary_documents_read": 0,
+    "primary_sources_checked": [
+      "DSCA major arms sales",
+      "DoD contract announcements",
+      "WAM",
+      "EDGE news",
+      "SEC filings",
+      "UK gov MoD news"
+    ],
+    "blocked_domains": [
+      "www.dsca.mil",
+      "www.war.gov",
+      "www.wam.ae",
+      "www.edgegroup.ae",
+      "www.sec.gov",
+      "www.gov.uk",
+      "www.gccbusinessnews.com"
+    ],
+    "note": "36 searches and fetches (29 searches, 7 fetches). All eight service lines, four scopes and every watchlist company were covered individually or in combined queries. Six primary hosts plus gccbusinessnews.com failed with ENOTFOUND, so 0 primary documents were read (below the minimum of 3 because of network limits). Added two watch items (Sanad-GE GEnx; Saudi F-35A). Considered and not added: Qatar Patriot depot award 18 Dec (missile defence), TAT TurbineAero APU MRO purchase 14 Dec (commercial), Boeing KC-46 Lot 13 (US), USCG MH-60R (US), Babcock submarine deal (naval), Hanwha Saudi localisation (land systems). Embraer, AAR, Hanwha-EDGE and Isa Air Base already on file; no new facts."
+  },
+  {
     "date": "2026-12-18",
     "items_added": 0,
     "items_evaluated": 8,

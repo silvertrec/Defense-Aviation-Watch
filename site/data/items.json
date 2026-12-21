@@ -44,6 +44,51 @@
     "added": "2026-11-25"
   },
   {
+    "id": "20261215-saudi-arabia-accepts-f-35a-offer-up-to-48-aircraft",
+    "date": "2026-12-15",
+    "headline": "Saudi Arabia reported to accept US offer for up to 48 F-35A and 49 F135 engines, about $24.3bn (reported 14 Dec)",
+    "priority": "watch",
+    "scope": "UAE / GCC",
+    "signal_type": "Market / demand",
+    "lines": [
+      "Military MRO",
+      "Engineering, training and simulation"
+    ],
+    "companies": [
+      "Lockheed Martin"
+    ],
+    "confidence": "Likely",
+    "evidence": "Single source",
+    "source": "The Defense Post (15 Dec 2026) and Army Recognition snippets, citing Bloomberg on 14 Dec. Primary documents (DSCA notice, Lockheed or Saudi release) not opened; hosts blocked. Contract values, sustainment scope and any offsets not verified.",
+    "url": "https://thedefensepost.com/2026/12/15/saudi-arabia-clears-f35-hurdle/",
+    "why": "A Saudi F-35 fleet creates long-term sustainment, training and facility demand in the Gulf (Military MRO, training). Work normally flows through Lockheed Martin and Saudi entities, so GAL's mechanism is teaming or subcontract access, not direct demand. Timing and scope are unknown.",
+    "action": "No action now.",
+    "basis": "Early signal for a Gulf fleet outside the UAE; no identified counterparty or decision window for GAL.",
+    "added": "2026-12-21"
+  },
+  {
+    "id": "20261214-sanad-wins-exclusive-25-year-ge-genx-repair-deal-fo",
+    "date": "2026-12-14",
+    "headline": "Sanad signs 25-year exclusive GE Aerospace GEnx engine repair agreement for MENA, with new Al Ain test cell by 2029 (14 Dec)",
+    "priority": "watch",
+    "scope": "Competitors / M&A",
+    "signal_type": "Partnership / MoU",
+    "lines": [
+      "Military MRO"
+    ],
+    "companies": [
+      "GE Aerospace"
+    ],
+    "confidence": "Likely",
+    "evidence": "Corroborated",
+    "source": "Aviation Week, WAM and TradeArabia listings (14 Dec 2026), seen as search results only; no article opened. GEnx powers commercial widebodies, so military relevance is indirect. Existing term is unclear (2034 or 2035 in different sources).",
+    "url": "https://aviationweek.com/mro/aircraft-propulsion/uaes-sanad-expands-genx-mro-repairs",
+    "why": "Sanad (Mubadala) is deepening OEM-backed engine MRO capacity in the UAE. This is mainly commercial, but it adds scale and OEM ties to a Military MRO peer and could shape GE engine sustainment access for Gulf military fleets.",
+    "action": "No action now.",
+    "basis": "Commercial engine deal; indirect to GAL's military service lines.",
+    "added": "2026-12-21"
+  },
+  {
     "id": "20261117-v2x-bahrain-isa-air-base-base-operations-support",
     "date": "2026-11-17",
     "headline": "V2X reportedly receives US Navy modification to keep base operations support at Isa Air Base, Bahrain, through November 2027",
