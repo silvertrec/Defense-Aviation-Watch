@@ -1,5 +1,29 @@
 [
   {
+    "date": "2026-12-22",
+    "items_added": 0,
+    "items_evaluated": 8,
+    "queries": 30,
+    "primary_documents_read": 0,
+    "primary_sources_checked": [
+      "DSCA major arms sales",
+      "DoD contract announcements",
+      "WAM",
+      "EDGE news",
+      "SEC filings",
+      "UK gov MoD news"
+    ],
+    "blocked_domains": [
+      "www.dsca.mil",
+      "www.war.gov",
+      "www.wam.ae",
+      "www.edgegroup.ae",
+      "www.sec.gov",
+      "www.gov.uk"
+    ],
+    "note": "30 searches and fetches (24 searches, 6 fetches). All eight service lines had two queries or a combined query; all four scopes and the watchlist were covered individually or in combined queries (Calidus, Generation 5, Tawazun, Hanwha, EDGE, AAR, Embraer, Lockheed, Boeing, GE, Airbus, Leonardo, CAE, Serco, Babcock, Amentum, KBR). Six primary hosts failed with ENOTFOUND, so 0 primary documents were read (below the minimum of 3 because of network limits). Nothing new added. Considered and not added, all already on file or out of scope: AMMROC-Airbus MoU, Qatar KC-46A, USAF KC-46 Lot 13, USCG MH-60R, TAT-TurbineAero APU deal, CAE-RoyalJet renewal (business jets), Saudi Thrush 710P firefighting award (April), Saudi aviation training FMS (Dec 2025). IDEX 2027 dates still conflict (item on file 21-25 Jan; search listings 25-29 Jan); item not edited."
+  },
+  {
     "date": "2026-12-21",
     "items_added": 2,
     "items_evaluated": 10,
