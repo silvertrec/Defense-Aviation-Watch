@@ -44,6 +44,29 @@
     "added": "2026-11-25"
   },
   {
+    "id": "20261222-aar-completes-65-stake-in-mro-holdings",
+    "date": "2026-12-22",
+    "headline": "AAR completes purchase of 65% of MRO Holdings on 22 December: about $1.7B for the stake ($945M cash, $780M AAR shares), $4.0B implied enterprise value",
+    "priority": "watch",
+    "scope": "Competitors / M&A",
+    "signal_type": "M&A / investment",
+    "lines": [
+      "Military MRO"
+    ],
+    "companies": [
+      "AAR"
+    ],
+    "confidence": "Likely",
+    "evidence": "Single source",
+    "source": "Search-result summary of AAR's 22 Dec 2026 8-K and press release (sec.gov, not opened: host blocked). Earlier AAR material gave a closing window of fiscal Q3 to February 2027, so this is earlier than expected. A 10-Q snippet quoted about $3.0B against the $4.0B enterprise value in later releases; the difference is not explained. Not verified: Gulf MRO capacity effects, military scope.",
+    "url": "https://www.sec.gov/Archives/edgar/data/0000001750/000110465926139912/tm2632182d2_ex99-1.htm",
+    "why": "Military MRO and Global MRO: AAR now controls a heavy-maintenance provider with about 10,000 staff and a stated $75M cost-synergy target, so a larger competitor and possible teaming partner for aircraft maintenance capacity. MRO Holdings is a commercial heavy-maintenance business, so direct overlap with GAL military lines is not shown.",
+    "action": "No action now.",
+    "basis": "Competitor closing, but commercial heavy MRO and no identified Gulf military counterparty or decision window.",
+    "added": "2026-12-23",
+    "disputed": true
+  },
+  {
     "id": "20261215-saudi-arabia-accepts-f-35a-offer-up-to-48-aircraft",
     "date": "2026-12-15",
     "headline": "Saudi Arabia reported to accept US offer for up to 48 F-35A and 49 F135 engines, about $24.3bn (reported 14 Dec)",
@@ -87,6 +110,26 @@
     "action": "No action now.",
     "basis": "Commercial engine deal; indirect to GAL's military service lines.",
     "added": "2026-12-21"
+  },
+  {
+    "id": "20261210-dubai-south-arakar-aed230m-mro-facility",
+    "date": "2026-12-10",
+    "headline": "Dubai South's MBRAH and Spain's Arakar Aviation (CFA Group) sign AED230M (US$63M) deal for a commercial MRO facility, signed at MEBAA Show 2026",
+    "priority": "watch",
+    "scope": "UAE / GCC",
+    "signal_type": "Market / demand",
+    "lines": [
+      "Military MRO"
+    ],
+    "companies": [],
+    "confidence": "Likely",
+    "evidence": "Single source",
+    "source": "WAM report of 10 Dec 2026 and TradeArabia, seen as search-result summaries only (WAM and trade pages not opened). Not verified: construction timing, any military or government work scope.",
+    "url": "https://www.wam.ae/en/article/c3ojtlu-mbrah-cfa-group-sign-aed230-million-deal-for-dubai",
+    "why": "Military MRO: adds line and base maintenance capacity for narrowbody and widebody commercial aircraft at Dubai South, a possible source of technicians and a local competitor for civil-derived fleets. No military scope is reported.",
+    "action": "No action now.",
+    "basis": "Commercial MRO capacity with no identified military scope or decision window.",
+    "added": "2026-12-23"
   },
   {
     "id": "20261117-v2x-bahrain-isa-air-base-base-operations-support",

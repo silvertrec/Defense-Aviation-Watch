@@ -1,5 +1,34 @@
 [
   {
+    "date": "2026-12-23",
+    "items_added": 2,
+    "items_evaluated": 10,
+    "queries": 36,
+    "primary_documents_read": 0,
+    "primary_sources_checked": [
+      "DSCA major arms sales",
+      "DoD contract announcements",
+      "WAM",
+      "EDGE news",
+      "SEC filings",
+      "UK gov MoD news",
+      "AAR investor relations",
+      "Dubai Media Office"
+    ],
+    "blocked_domains": [
+      "www.dsca.mil",
+      "www.war.gov",
+      "www.wam.ae",
+      "www.edgegroup.ae",
+      "www.sec.gov",
+      "www.gov.uk",
+      "investors.aarcorp.com",
+      "www.aviationpros.com",
+      "www.mediaoffice.ae"
+    ],
+    "note": "36 searches and fetches (27 searches, 9 fetches, all fetches blocked). All eight service lines had at least one query and most had two, via combined queries; all four scopes and the watchlist were covered individually or in combined queries (Calidus, General Atomics, Generation 5, Tawazun, Hanwha, EDGE, AAR, Embraer, AMMROC, Lockheed, Boeing, GE, Airbus, Leonardo, CAE, Serco, Babcock, Amentum, KBR). Nine hosts failed with ENOTFOUND, so 0 primary documents were read (below the minimum of 3 because of network limits). Added: AAR closing of MRO Holdings, Dubai South Arakar MRO facility. Considered and not added: Qatar KC-46A, USAF KC-46 Lot 13, F135 sustainment award, Amentum AFCENT O&M award (undated), V2X and Kay and Associates Kuwait awards (undated), CAE-RoyalJet, Saudi Thrush award. IDEX 2027 dates conflict still unresolved."
+  },
+  {
     "date": "2026-12-22",
     "items_added": 0,
     "items_evaluated": 8,
