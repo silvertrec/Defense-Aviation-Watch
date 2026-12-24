@@ -1,5 +1,33 @@
 [
   {
+    "date": "2026-12-24",
+    "items_added": 0,
+    "items_evaluated": 8,
+    "queries": 36,
+    "primary_documents_read": 0,
+    "primary_sources_checked": [
+      "DSCA major arms sales",
+      "DoD contract announcements",
+      "WAM",
+      "EDGE news",
+      "SEC filings",
+      "UK gov MoD news",
+      "Tawazun Council"
+    ],
+    "blocked_domains": [
+      "www.dsca.mil",
+      "www.war.gov",
+      "www.wam.ae",
+      "www.edgegroup.ae",
+      "www.sec.gov",
+      "www.gov.uk",
+      "tawazun.ae",
+      "aviationweek.com",
+      "www.janes.com"
+    ],
+    "note": "36 searches and fetches (27 searches, 9 fetches, all fetches blocked). Every service line had one or two queries (some combined), all four scopes and all watchlist names were covered individually or in combined queries. 0 primary documents read (below the minimum of 3 because of network limits). Added nothing. Considered and not added: AAR fiscal 2026 results and segment realignment (secondary source), TAT-TurbineAero APU MRO (commercial), GE F110 production award, GE-ITP Aero TrueChoice, Boeing KC-46 Lot 13 (already seen), Qatar KC-46A, Falcon Aviation SAR (undated), Janes Boeing Saudi and Qatar F-15 support (undated). The AED11bn AFAD performance-based logistics contract with GAL appeared in results with no date; not added because it could not be dated or opened."
+  },
+  {
     "date": "2026-12-23",
     "items_added": 2,
     "items_evaluated": 10,
