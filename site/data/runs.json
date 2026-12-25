@@ -1,5 +1,31 @@
 [
   {
+    "date": "2026-12-25",
+    "items_added": 0,
+    "items_evaluated": 6,
+    "queries": 33,
+    "primary_documents_read": 0,
+    "primary_sources_checked": [
+      "DSCA major arms sales",
+      "DoD contract announcements",
+      "WAM",
+      "EDGE news",
+      "SEC filings",
+      "UK gov MoD news",
+      "Tawazun Council"
+    ],
+    "blocked_domains": [
+      "www.dsca.mil",
+      "www.war.gov",
+      "www.wam.ae",
+      "www.edgegroup.ae",
+      "www.sec.gov",
+      "www.gov.uk",
+      "tawazun.ae"
+    ],
+    "note": "33 searches and fetches (26 searches, 7 fetches, all fetches blocked). Each service line had at least one query, several two or more; all four scopes and most watchlist names covered individually or in combined queries (Calidus, Hanwha, AMMROC, Embraer, Generation 5, AAR, Serco, Babcock, Amentum, KBR, CAE, Boeing, Lockheed, GE, Airbus, Leonardo, General Atomics, EDGE, Tawazun). 0 primary documents read (below the minimum of 3 because of network limits). Added nothing. Considered and not added: KC-46 Lot 13 (Boeing, US; already seen), Sikorsky Coast Guard MH-60R (non-Gulf), CAE C-130 training (US), TAT-TurbineAero APU MRO (commercial), AAR-MRO Holdings (already on file), Saudi Thrush 710P firefighting (April 2026, older)."
+  },
+  {
     "date": "2026-12-24",
     "items_added": 0,
     "items_evaluated": 8,
