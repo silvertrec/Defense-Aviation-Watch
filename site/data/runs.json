@@ -1,5 +1,34 @@
 [
   {
+    "date": "2026-12-28",
+    "items_added": 0,
+    "items_evaluated": 8,
+    "queries": 36,
+    "primary_documents_read": 0,
+    "primary_sources_checked": [
+      "DSCA major arms sales",
+      "DoD contract announcements",
+      "WAM",
+      "EDGE news",
+      "SEC filings",
+      "UK gov MoD news",
+      "Tawazun Council"
+    ],
+    "blocked_domains": [
+      "www.dsca.mil",
+      "www.war.gov",
+      "www.wam.ae",
+      "www.edgegroup.ae",
+      "www.sec.gov",
+      "www.gov.uk",
+      "www.tawazun.ae",
+      "www.navfac.navy.mil",
+      "www.geaerospace.com",
+      "thrushaircraft.com"
+    ],
+    "note": "36 searches and fetches (26 searches, 10 fetches, all fetches blocked). All eight service lines and four scopes covered; at least two queries for most lines, and watchlist names covered in combined queries (AAR, AMMROC, Boeing, Calidus, EDGE, Embraer, GE, General Atomics, Hanwha, Lockheed, Serco, Tawazun, Generation 5, Airbus, Leonardo, Babcock, Amentum, KBR, CAE). 0 primary documents read (below the minimum of 3 because of network limits). Added nothing. Considered and not added: Oman F-16 sustainment (on file), Sanad GEnx (on file), V2X Bahrain (on file), KC-46 Lot 13 (non-Gulf), Amentum ICBM task order (non-Gulf), RoyalJet-CAE renewal (commercial), Qatar F-15QA training and Boeing-Barzan LOI (older, single source)."
+  },
+  {
     "date": "2026-12-25",
     "items_added": 0,
     "items_evaluated": 6,
