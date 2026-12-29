@@ -1,5 +1,33 @@
 [
   {
+    "date": "2026-12-29",
+    "items_added": 0,
+    "items_evaluated": 7,
+    "queries": 33,
+    "primary_documents_read": 0,
+    "primary_sources_checked": [
+      "DSCA major arms sales",
+      "DoD contract announcements",
+      "WAM",
+      "EDGE news",
+      "SEC filings",
+      "UK gov MoD news",
+      "Tawazun Council"
+    ],
+    "blocked_domains": [
+      "www.dsca.mil",
+      "www.war.gov",
+      "www.wam.ae",
+      "www.edgegroup.ae",
+      "www.sec.gov",
+      "www.gov.uk",
+      "www.tawazun.ae",
+      "www.prnewswire.com",
+      "thedefensepost.com"
+    ],
+    "note": "33 searches and fetches (23 searches, 10 fetches, all fetches blocked). All eight service lines and four scopes covered; watchlist names covered in combined queries (AAR, AMMROC, Boeing, Calidus, EDGE, Embraer, GE, General Atomics, Hanwha, Lockheed, Serco, Tawazun, Generation 5, Airbus, Leonardo, Babcock, Amentum, KBR, CAE). 0 primary documents read (below the minimum of 3 because of network limits). Added nothing. Considered and not added: Qatar KC-46A (on file), Sanad GEnx (on file), AAR MRO Holdings (on file), AMMROC-Airbus MoU (on file), KBR AFCAP V Al Dhafra dining and aircraft services (May 2026, US contract, not GAL scope), CACI ARKA and Space-Eyes KMS (non-Gulf), V2X C-12 IDIQ (US). Proposed watchlist names Babcock and Amentum produced no Gulf signal."
+  },
+  {
     "date": "2026-12-28",
     "items_added": 0,
     "items_evaluated": 8,
