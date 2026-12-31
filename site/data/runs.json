@@ -1,5 +1,33 @@
 [
   {
+    "date": "2026-12-31",
+    "items_added": 0,
+    "items_evaluated": 7,
+    "queries": 32,
+    "primary_documents_read": 0,
+    "primary_sources_checked": [
+      "DSCA major arms sales",
+      "DoD contract announcements",
+      "WAM",
+      "EDGE news",
+      "SEC filings",
+      "UK gov MoD news",
+      "Tawazun Council",
+      "AAR investor relations"
+    ],
+    "blocked_domains": [
+      "www.dsca.mil",
+      "www.war.gov",
+      "www.wam.ae",
+      "www.edgegroup.ae",
+      "www.sec.gov",
+      "www.gov.uk",
+      "www.tawazun.ae",
+      "investors.aar.com"
+    ],
+    "note": "32 searches and fetches (24 searches, 8 fetches, all fetches blocked). All eight service lines (two queries each, some combined) and four scopes covered; watchlist names covered in combined queries (AAR, AMMROC, Boeing, Calidus, EDGE, Embraer, GE, General Atomics, Hanwha, Lockheed, Serco, Tawazun, Generation 5, Airbus, Leonardo, Babcock, Amentum, KBR, CAE, GAL). 0 primary documents read (below the minimum of 3 because of network limits). Added nothing. Considered and not added: AAR MRO Holdings close (on file), Saudi F-35A (on file), Oman F-16 sustainment (on file), Belgium MQ-9B support $22.6M (non-Gulf), Serco-QinetiQ US $292M (non-Gulf, no GAL line), Boeing KC-46 Lot 13 (US), US Coast Guard MH-60R (non-Gulf). Proposed names Babcock, KBR and CAE produced no Gulf signal; Amentum produced only a US AFCENT award, no Gulf-GAL signal."
+  },
+  {
     "date": "2026-12-30",
     "items_added": 0,
     "items_evaluated": 8,
