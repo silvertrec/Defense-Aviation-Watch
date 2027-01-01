@@ -1,5 +1,33 @@
 [
   {
+    "date": "2027-01-01",
+    "items_added": 0,
+    "items_evaluated": 8,
+    "queries": 35,
+    "primary_documents_read": 0,
+    "primary_sources_checked": [
+      "DSCA major arms sales",
+      "DoD contract announcements",
+      "WAM",
+      "EDGE news",
+      "SEC filings",
+      "UK gov MoD news",
+      "Tawazun Council",
+      "AAR investor relations"
+    ],
+    "blocked_domains": [
+      "www.dsca.mil",
+      "www.war.gov",
+      "www.wam.ae",
+      "www.edgegroup.ae",
+      "www.sec.gov",
+      "www.gov.uk",
+      "www.tawazun.ae",
+      "investors.aar.com"
+    ],
+    "note": "35 searches and fetches (27 searches, 8 fetches, all fetches blocked). All eight service lines, four scopes and every watchlist name covered, some in combined queries. 0 primary documents read (below the minimum of 3 because of network limits). Added nothing. Corrected the IDEX/NAVDEX 2027 item to 25-29 Jan (WAM and Abu Dhabi Media Office snippets) and raised it to med. Considered and not added: Kuwait C-17 support and Saudi $1.96B FMS (July 2026, stale), Saudi C-27J MPA (Feb 2026, stale), KC-46 Lot 13 (US), Amentum AFCENT (Dec 2024). Proposed names Babcock, KBR and CAE produced no Gulf signal."
+  },
+  {
     "date": "2026-12-31",
     "items_added": 0,
     "items_evaluated": 7,
